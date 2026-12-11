@@ -1,0 +1,6 @@
+{
+  "name": "WebUp Sites",
+  "description": "Sites profissionais prontos para clínicas, academias, escritórios e negócios locais aparecerem no Google e receberem mais clientes pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
